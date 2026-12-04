@@ -1,9 +1,9 @@
 {
-  "version": "0.2.12",
-  "versionCode": 75,
+  "version": "0.3.0",
+  "versionCode": 76,
   "package": "com.shiji.life",
   "minSdk": 26,
   "targetSdk": 35,
-  "sha256": "aa7331b6d5277caa8bef1dfd62da6b1ad722c7d473d1281c70850ae5f1d6809a",
-  "bytes": 215563
+  "sha256": "e3841a4176406dc007143370f9168190f4bc2e87a3f3f4c87b62b4f68d9a625f",
+  "bytes": 219659
 }
